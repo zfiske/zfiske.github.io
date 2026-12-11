@@ -678,6 +678,11 @@ a:hover {
   display: block;
 }
 
+.insta-wrapper iframe.instagram-media {
+  max-width: none !important;
+  width: 100% !important;
+}
+
 form {
   display: flex;
   flex-direction: column;
